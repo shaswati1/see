@@ -87,7 +87,7 @@ python generate_eval_images.py \
 
 ---
 
-## Evaluate generated images
+## 🧪 Evaluate generated images
 
 ```bash
 python eval_images.py \
@@ -103,7 +103,7 @@ python eval_images.py \
 
 ---
 
-## Compute Accuracy
+## 📊 Compute Accuracy
 
 ```bash
 python calculate_accuracy.py \
@@ -130,7 +130,7 @@ python calculate_accuracy.py \
 
 ---
 
-### Evaluation Settings
+### 🧪 Evaluation Settings
 
 We evaluate each Concept Erasure Technique (CET) using the **best-performing hyperparameters, training settings, and edit configurations recommended in their original papers or official repositories**. 
 
