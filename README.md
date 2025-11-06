@@ -132,7 +132,7 @@ python calculate_accuracy.py \
 
 ### 🧪 Evaluation Settings
 
-We evaluate each Concept Erasure Technique (CET) using the **best-performing hyperparameters, training settings, and edit configurations recommended in their original papers or official repositories**. 
+We evaluate each Concept Erasure Technique (CET) using the best-performing hyperparameters, training settings, and edit configurations recommended in their original papers or official repositories. 
 
 ---
 
