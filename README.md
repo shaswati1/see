@@ -90,7 +90,7 @@ python generate_eval_images.py \
 
 ---
 
-## ✅ Automated Evaluation
+## ✅ Evaluate generated images
 
 ```bash
 python eval_images.py \
