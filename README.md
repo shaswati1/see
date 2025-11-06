@@ -59,12 +59,12 @@ Example:
 
 ---
 
-### ✅ 1️⃣ Build semantic hierarchy
+### Build semantic hierarchy
 ```bash
 python semantic_hierarchy.py
 ```
 
-### ✅ 2️⃣ Create evaluation prompts for a target concept
+### Create evaluation prompts for a target concept
 ```bash
 python create_eval_set.py \
   --hierarchy semantic_hierarchy.json \
@@ -72,7 +72,7 @@ python create_eval_set.py \
   --eval_dim neighboring_impact evasion attr_leakage
 ```
 
-### ✅ 3️⃣ Generate images using an edited diffusion model
+### Generate images using an edited diffusion model
 ```bash
 python generate_eval_images.py \
   --sd_version <sd_version> \
@@ -87,7 +87,7 @@ python generate_eval_images.py \
 
 ---
 
-## ✅ Evaluate generated images
+## Evaluate generated images
 
 ```bash
 python eval_images.py \
@@ -103,7 +103,7 @@ python eval_images.py \
 
 ---
 
-## ✅ Compute Accuracy
+## Compute Accuracy
 
 ```bash
 python calculate_accuracy.py \
