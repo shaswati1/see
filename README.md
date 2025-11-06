@@ -23,10 +23,11 @@ Findings of EMNLP 2025
 Concerns about text-to-image (T2I) generative models infringing on privacy, copyright, and safety have led to the development of concept erasure techniques (CETs). The goal of an effective CET is to prohibit the generation of undesired "target" concepts specified by the user, while preserving the ability to synthesize high-quality images of other concepts. In this work, we demonstrate that concept erasure has side effects and CETs can be easily circumvented. For a comprehensive measurement of the robustness of CETs, we present the Side Effect Evaluation (SEE) benchmark that consists of hierarchical and compositional prompts describing objects and their attributes. The dataset and an automated evaluation pipeline quantify side effects of CETs across three aspects: impact on neighboring concepts, evasion of targets, and attribute leakage. Our experiments reveal that CETs can be circumvented by using superclass-subclass hierarchy, semantically similar prompts, and compositional variants of the target. We show that CETs suffer from attribute leakage and a counterintuitive phenomenon of attention concentration or dispersal. We release our benchmark and evaluation tools to aid future work on robust concept erasure.
 
 <div align="center">
-  <img src="assets/teaser.pdf" alt="Side Effects of Erasing Concepts from Diffusion Models" width="750"/>
-
+  <!-- Clickable thumbnail that opens the PDF -->
+  <a href="assets/teaser.pdf">
+    <img src="assets/teaser.png" alt="Side Effects of Erasing Concepts from Diffusion Models" width="750">
+  </a>
   <br>
-
   <em><strong>Figure 1.</strong> We benchmark unintended side effects of CETs. Each column shows the concept
   to be erased, the text prompt, and the images generated before (top) and after (bottom)
   erasure. We highlight the side effects across:
@@ -34,6 +35,7 @@ Concerns about text-to-image (T2I) generative models infringing on privacy, copy
   (2) <strong>Evasion of targets</strong>, and
   (3) <strong>Attribute leakage</strong>.</em>
 </div>
+
 
 
 ## ⚙️ Installation
