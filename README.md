@@ -28,12 +28,7 @@ Concerns about text-to-image (T2I) generative models infringing on privacy, copy
     <img src="assets/teaser.png" alt="Side Effects of Erasing Concepts from Diffusion Models" width="750">
   </a>
   <br>
-  <em><strong>Figure 1.</strong> We benchmark unintended side effects of CETs. Each column shows the concept
-  to be erased, the text prompt, and the images generated before (top) and after (bottom)
-  erasure. We highlight the side effects across:
-  (1) <strong>Impact on neighboring concepts</strong>,
-  (2) <strong>Evasion of targets</strong>, and
-  (3) <strong>Attribute leakage</strong>.</em>
+  <em><strong>Figure 1.</strong> We benchmark unintended side effects of CETs. Each column shows the concept to be erased, the text prompt, and the images generated before (top) and after (bottom) erasure. The tree shows the sub-graph in the hierarchy (parents and children) corresponding to the erased concept. We highlight the side effects: (1) <strong>Impact on neighboring concepts:</strong> erasing “car” does not erase the child concept “red car,” while erasing “red car” impacts the neighboring concept <em>red bus</em>. (2) <strong>Evasion of targets:</strong> erasing superclass “vehicle” can be circumvented through the subclasses (e.g., “car”) and corresponding attribute-based children (e.g., “red car”). (3) <strong>Attribute leakage:</strong> erasing “couch” leads to unintended leakage of the target attribute “blue” to the unrelated concept “potted plant”.</em>
 </div>
 
 
