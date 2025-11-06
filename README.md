@@ -52,7 +52,7 @@ conda activate see
 | Superclasses | **11** |
 | Base objects | **79** |
 | Attribute groups | **3** |
-| Total compositional variants | **5,067** |
+| Total compositional variants | **5,056** |
 
 Example:  
 > 🚗 vehicle → car → red car → small red wooden car → …
