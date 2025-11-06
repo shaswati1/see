@@ -143,7 +143,3 @@ python calculate_accuracy.py \
 ```
 
 ---
-
-## 📬 Contact
-
-📧 ssaha3@umbc.edu
