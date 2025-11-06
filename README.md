@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🧠 Side Effects of Erasing Concepts from Diffusion Models (SEE)
+# 🧠 Side Effects of Erasing Concepts from Diffusion Models
 
 [![Paper](https://img.shields.io/badge/Paper-ACL%20Findings%202025-red)](https://aclanthology.org/2025.findings-emnlp.810.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
