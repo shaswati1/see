@@ -98,7 +98,8 @@ python eval_images.py \
   --eval_dims <neighboring_impact | evasion | attr_leakage | multiple> \
   --verifiers <CLIP BLIP QWEN2.5VL Florence-2-base> \
   --device <device>
- 
+
+
 ```
 
 ---
